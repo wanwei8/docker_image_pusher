@@ -21,7 +21,7 @@
 
 #qwenllm/qwen3-asr:latest
 
-arm64v8/debian:stable
+library/debian:trixie-backports
 #debian:bullseye
 #debian:bullseye-slim
 
