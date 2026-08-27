@@ -21,8 +21,7 @@
 
 #qwenllm/qwen3-asr:latest
 
-arm64v8/debian:bullseye
-arm64v8/debian:bullseye-slim
+arm64v8/debian:stable
 #debian:bullseye
 #debian:bullseye-slim
 
