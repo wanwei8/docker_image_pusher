@@ -1,26 +1,28 @@
-nginx:stable-alpine
+# nginx:stable-alpine
 #支持私库
-k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
-xhofe/alist:latest
+# k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
+# xhofe/alist:latest
 #支持指定架构
---platform=linux/arm64 xiaoyaliu/alist
-zlmediakit/zlmediakit:master
-python:alpine3.19
+#--platform=linux/arm64 xiaoyaliu/alist
+# zlmediakit/zlmediakit:master
+#python:alpine3.19
 
 #portainer/portainer-ce:sts
-6053537/portainer-ce
+#6053537/portainer-ce
 #mysql:8.0
 #mysql:8.0.44
-mysql:8.4
+#mysql:8.4
 #nginx:1.28.0-alpine
 #eclipse-temurin:8-jre
 
-quay.io/minio/minio
+#quay.io/minio/minio
 
-emqx/emqx:6.2.0
+#emqx/emqx:6.2.0
 
 #qwenllm/qwen3-asr:latest
 
+arm64v8/debian:bullseye
+arm64v8/debian:bullseye-slim
 #debian:bullseye
 #debian:bullseye-slim
 
