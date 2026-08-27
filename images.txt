@@ -21,9 +21,10 @@
 
 #qwenllm/qwen3-asr:latest
 
---platform linux/arm64 haproxytech/haproxy-debian:3.5
-#debian:bullseye
-#debian:bullseye-slim
+# --platform linux/arm64 haproxytech/haproxy-debian:3.5
+--platform linux/arm64 debian:bullseye
+--platform linux/arm64 debian:bullseye-slim
+--platform linux/arm64 library/debian:trixie
 
 #registry.cn-hangzhou.aliyuncs.com/funasr_repo/funasr:funasr-runtime-sdk-online-cpu-0.1.13
 
