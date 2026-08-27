@@ -21,7 +21,7 @@
 
 #qwenllm/qwen3-asr:latest
 
-osrf/debian_arm64:trixie
+--platform linux/arm64 haproxytech/haproxy-debian:3.5
 #debian:bullseye
 #debian:bullseye-slim
 
