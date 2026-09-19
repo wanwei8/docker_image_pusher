@@ -20,7 +20,7 @@
 #emqx/emqx:6.2.0
 
 #qwenllm/qwen3-asr:latest
-
+safarov/freeswitch
 # --platform linux/arm64 haproxytech/haproxy-debian:3.5
 --platform linux/arm64 debian:bullseye
 --platform linux/arm64 debian:bullseye-slim
