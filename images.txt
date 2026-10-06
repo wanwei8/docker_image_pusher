@@ -14,7 +14,7 @@
 #mysql:8.4
 #nginx:1.28.0-alpine
 #eclipse-temurin:8-jre
-
+ghcr.io/xiaoyu-ai/jrebel-license-server:latest
 #quay.io/minio/minio
 
 #emqx/emqx:6.2.0
@@ -22,9 +22,9 @@
 #qwenllm/qwen3-asr:latest
 safarov/freeswitch
 # --platform linux/arm64 haproxytech/haproxy-debian:3.5
---platform linux/arm64 debian:bullseye
---platform linux/arm64 debian:bullseye-slim
---platform linux/arm64 library/debian:trixie
+#--platform linux/arm64 debian:bullseye
+#--platform linux/arm64 debian:bullseye-slim
+#--platform linux/arm64 library/debian:trixie
 
 #registry.cn-hangzhou.aliyuncs.com/funasr_repo/funasr:funasr-runtime-sdk-online-cpu-0.1.13
 
@@ -34,6 +34,6 @@ safarov/freeswitch
 
 #syq163/emoti-voice:latest
 
-ubuntu:22.04
---platform=linux/arm64 ubuntu:22.04
-docker.io/ubuntu:24.10
+#ubuntu:22.04
+#--platform=linux/arm64 ubuntu:22.04
+#docker.io/ubuntu:24.10
