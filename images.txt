@@ -20,7 +20,7 @@
 #emqx/emqx:6.2.0
 
 #qwenllm/qwen3-asr:latest
-safarov/freeswitch
+#safarov/freeswitch
 # --platform linux/arm64 haproxytech/haproxy-debian:3.5
 #--platform linux/arm64 debian:bullseye
 #--platform linux/arm64 debian:bullseye-slim
@@ -29,8 +29,8 @@ safarov/freeswitch
 #registry.cn-hangzhou.aliyuncs.com/funasr_repo/funasr:funasr-runtime-sdk-online-cpu-0.1.13
 
 #rabbitmq:3.13-management
-rabbitmq:4.2.0-management
-rabbitmq:4.1.5-management-alpine
+#rabbitmq:4.2.0-management
+#rabbitmq:4.1.5-management-alpine
 
 #redis:bookworm
 
